@@ -153,6 +153,20 @@ code {
     background: var(--highlight);
 }
 
+pre {
+    font: inherit;
+    margin-top: 16px;
+    padding: 12px 16px;
+    border: 1px solid var(--sub);
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+pre code {
+    padding: 0;
+    background: none;
+}
+
 article img {
     display: block;
     max-width: 100%;

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showing your heart rate on your site</title>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fff8fa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#181214" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/webp" href="../../favicon.webp">
+    <link rel="stylesheet" href="../../assets/blog.css">
+</head>
+<body>
+<main>
+    <a href="../">Back to blog</a>
+    <article>
+        <time datetime="2026-11-03">Nov 3, 2026</time>
+        <h1>Showing your heart rate on your site</h1>
+
+        <p>You need a heart rate device that works with Pulsoid (I use a Fitbit Air), the Pulsoid app and a free Pulsoid account.</p>
+
+        <h2>1. Connect your device</h2>
+        <p>Open the Pulsoid app, log in and pick your device from the list. Some devices need a setting turned on first, like heart rate sharing. Pulsoid has <a href="https://blog.pulsoid.net/blog/categories/device-setup-guides">setup guides</a> for many devices. When your BPM shows up, it works.</p>
+
+        <h2>2. Make a widget</h2>
+        <p>Go to pulsoid.net/ui/configuration, create a widget and copy its URL:</p>
+        <pre><code>https://pulsoid.net/widget/view/YOUR-ID</code></pre>
+        <p>In the widget settings then you can change things like the color, the font, the icon and more.</p>
+
+        <h2>3. Add it to your page</h2>
+        <p>HTML:</p>
+        <pre><code>&lt;!-- loads pulsoid --&gt;
+&lt;iframe src="https://pulsoid.net/widget/view/YOUR-ID" title="my heart rate"&gt;&lt;/iframe&gt;</code></pre>
+        <p>CSS:</p>
+        <pre><code>iframe {
+    display: block;
+    width: 400px;
+    height: 200px;
+    border: 0;
+    /* widget is light only bc a dark page would have a white box behind it */
+    color-scheme: light;
+    zoom: 0.4;
+}</code></pre>
+        <p><code>color-scheme: light</code> stops the browser from painting a white box behind the widget on dark pages. <code>zoom: 0.4</code> makes it smaller, change it to what you like.</p>
+
+        <h2>Note</h2>
+        <p>The widget is empty when your device is offline, and some devices need your phone nearby. Pulsoid is usually made for streamers, so I could imagine embedding it on a site could stop working someday.</p>
+    </article>
+    <footer>
+        <div>
+            <a href="https://github.com/chrissitxt">GitHub</a>
+            <a href="mailto:chrissi.txt@protonmail.com">Email</a>
+            <a href="https://signal.me/#eu/OvL9iVYSMjoonP27f62G2jyj0mdnVQQM7dMZlRCDUpo1ir_4K5JL-7lOneJD_lrE">Signal</a>
+        </div>
+    </footer>
+</main>
+</body>
+</html>

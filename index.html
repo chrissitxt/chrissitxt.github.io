@@ -134,6 +134,16 @@ p {
     font-size: 0.9em;
     color: var(--sub);
 }
+
+iframe {
+    display: block;
+    width: 400px;
+    height: 200px;
+    border: 0;
+    /* widget is light only bc a dark page would have a white box behind it */
+    color-scheme: light;
+    zoom: 0.4;
+}
     </style>
 </head>
 <body>
@@ -143,7 +153,9 @@ p {
     <p>I like building lightweight, privacy-friendly software, and pretty much everything I do ends up open-source on <a href="https://github.com/chrissitxt">GitHub</a>.</p>
     <p>In the past, I coded Minecraft mods in Java and published them on <a href="https://modrinth.com/user/chrissi">Modrinth</a>. At the moment I'm learning HTML, CSS and JS and working on different web apps.</p>
     <p>The easiest way to get in touch with me is <a href="mailto:chrissi.txt@protonmail.com">Email</a> or <a href="https://signal.me/#eu/OvL9iVYSMjoonP27f62G2jyj0mdnVQQM7dMZlRCDUpo1ir_4K5JL-7lOneJD_lrE">Signal</a>.</p>
-    <p class="sub">I sometimes write on my <a href="blog/">blog</a>.</p>
+    <p class="sub">I sometimes write on my <a href="blog/">blog</a>. Also, here's my heart rate rn, measured with a Fitbit Air. If nothing shows up below, it's prob not connected.</p>
+    <!-- loads pulsoid -->
+    <iframe src="https://pulsoid.net/widget/view/33af768a-7a6a-4db6-b3c8-01afab320bc5" title="my heart rate"></iframe>
 </main>
 <script>
 const button = document.querySelector("button");
